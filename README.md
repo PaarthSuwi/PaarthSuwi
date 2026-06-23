@@ -7,6 +7,7 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/paarth-srivastava-65806623b)
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/paarth.suwi)
 [![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/PaarthSuwi)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-4FD1FF?style=for-the-badge&logo=vercel&logoColor=white)](https://paarth-srivastava-portfolio.vercel.app)
 
 ![Profile Views](https://komarev.com/ghpvc/?username=PaarthSuwi&color=blueviolet&style=flat-square&label=Profile+Views)
 
